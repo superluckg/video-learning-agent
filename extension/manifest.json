@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Video Learning Agent",
+  "version": "0.1.0",
+  "description": "把当前页视频链接一键提交给 Video Learning Agent Video Agent 分析",
+  "permissions": ["tabs", "sidePanel", "storage"],
+  "host_permissions": ["http://127.0.0.1:9090/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Video Learning Agent 视频分析"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
